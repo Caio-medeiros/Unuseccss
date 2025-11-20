@@ -1,0 +1,5 @@
+{
+  "name": "Unusecss",
+  "description": "A powerful tool that scans your HTML and CSS to identify unused classes, visualizing the bloat and offering AI-powered optimization insights.",
+  "requestFramePermissions": []
+}
